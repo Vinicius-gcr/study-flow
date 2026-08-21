@@ -1,0 +1,1 @@
+O StudyFlow é uma solução web desenvolvida na plataforma Lovable para ajudar estudantes a organizar rotinas, acompanhar metas diárias e otimizar o fluxo de aprendizado. O projeto combina uma interface moderna e intuitiva para gerenciamento de tempo com uma apresentação completa desenvolvida no Gamma.  
