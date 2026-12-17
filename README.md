@@ -1,21 +1,21 @@
 # StudyFlow
 
-Protótipo de plataforma web para estudantes organizarem a rotina, acompanharem metas diárias e registrarem o progresso dos estudos. A interface de gerenciamento de tempo foi montada no Lovable e o projeto tem uma apresentação completa feita no Gamma.
+Prototype of a web platform where students organize their routine, follow daily goals and record study progress. The time management interface was built in Lovable and the project has a full presentation made in Gamma.
 
 ## Links
 
-- Aplicação: https://studyflow-buddy-31.lovable.app
-- Apresentação: https://gamma.app/docs/StudyFlow-fjl0r0adrf1kagr
+- Application: https://studyflow-buddy-31.lovable.app
+- Presentation: https://gamma.app/docs/StudyFlow-fjl0r0adrf1kagr
 
-## Conteúdo do repositório
+## Repository contents
 
-| Arquivo | Descrição |
+| File | Description |
 |---|---|
-| `study-flow.pdf` | Apresentação do projeto feita no Gamma, com os links da aplicação e da apresentação online |
+| `study-flow.pdf` | Project presentation made in Gamma, containing the links to the application and to the online slides |
 
-O código-fonte não fica neste repositório: a aplicação foi construída e é publicada pela plataforma Lovable.
+The source code is not in this repository. The application was built and is published by the Lovable platform.
 
-## Tecnologias
+## Tools
 
-- Lovable (aplicação web)
-- Gamma (apresentação)
+- Lovable (web application)
+- Gamma (presentation)
